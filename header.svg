@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060913" />
+      <stop offset="55%" stop-color="#0b1224" />
+      <stop offset="100%" stop-color="#071826" />
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#00f5d4" />
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="18%" cy="45%" r="42%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="82%" cy="52%" r="40%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.45" />
+    </pattern>
+
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .blink { animation: blinkAnim 1.1s steps(1, end) infinite; }
+      .pulse { animation: pulseAnim 2.2s ease-in-out infinite; }
+      .dashFlow { stroke-dasharray: 5 5; animation: dashMove 1.4s linear infinite; }
+      @keyframes blinkAnim { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulseAnim { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes dashMove { to { stroke-dashoffset: -20; } }
+    </style>
+  </defs>
+
+  
+  <rect x="6" y="6" width="1188" height="288" rx="16" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="6" y="6" width="1188" height="288" rx="16" fill="url(#grid)" />
+  <rect x="6" y="6" width="1188" height="288" rx="16" fill="url(#glowLeft)" />
+  <rect x="6" y="6" width="1188" height="288" rx="16" fill="url(#glowRight)" />
+
+  
+  <path d="M 22 6 H 1178 A 16 16 0 0 1 1194 22 V 44 H 6 V 22 A 16 16 0 0 1 22 6 Z" fill="#0f172a" opacity="0.85" />
+  <line x1="6" y1="44" x2="1194" y2="44" stroke="#1e293b" stroke-width="1" />
+  <circle cx="32" cy="25" r="5.5" fill="#ff5f56" />
+  <circle cx="51" cy="25" r="5.5" fill="#ffbd2e" />
+  <circle cx="70" cy="25" r="5.5" fill="#27c93f" />
+  <text x="600" y="29" text-anchor="middle" fill="#64748b" font-size="12" class="mono">nimish@bengaluru-eks-prod — zsh — production-control-plane</text>
+
+  
+  <circle cx="1044" cy="25" r="4.5" fill="#00f5d4" filter="url(#glow)" class="pulse" />
+  <text x="1057" y="29" fill="#00f5d4" font-size="11" font-weight="600" class="mono">CLUSTER: HEALTHY</text>
+
+  
+  <text x="48" y="88" font-size="14.5" class="mono">
+    <tspan fill="#00f5d4" font-weight="700">nimish@prod</tspan><tspan fill="#64748b">:</tspan><tspan fill="#818cf8">~</tspan><tspan fill="#94a3b8">$ </tspan><tspan fill="#e2e8f0">./whoami --scale</tspan>
+  </text>
+  <rect x="310" y="75" width="8.5" height="15" rx="1.5" fill="#00f5d4" class="blink" />
+
+  <text x="46" y="148" fill="url(#nameGrad)" font-size="45" font-weight="800" letter-spacing="1.8" class="sans">NIMISH SAKALKALE</text>
+
+  <text x="48" y="182" fill="#cbd5e1" font-size="15.5" font-weight="500" class="sans">Backend &amp; Distributed Systems Engineer • Cloud / SRE</text>
+  <text x="48" y="207" fill="#64748b" font-size="13" class="mono">chasing sub-50ms APIs, debugging Kafka lag &amp; deleting legacy code</text>
+
+  
+  <g transform="translate(48, 232)">
+    <rect x="0" y="0" width="114" height="30" rx="7" fill="#0f172a" stroke="#00f5d4" stroke-opacity="0.45" />
+    <text x="57" y="19.5" text-anchor="middle" fill="#00f5d4" font-size="11.5" font-weight="700" class="mono">162+ PRs</text>
+
+    <rect x="126" y="0" width="134" height="30" rx="7" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="193" y="19.5" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="700" class="mono">~1,100 TESTS</text>
+
+    <rect x="272" y="0" width="116" height="30" rx="7" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.45" />
+    <text x="330" y="19.5" text-anchor="middle" fill="#a78bfa" font-size="11.5" font-weight="700" class="mono">p99: 33ms</text>
+
+    <rect x="400" y="0" width="152" height="30" rx="7" fill="#0f172a" stroke="#34d399" stroke-opacity="0.45" />
+    <text x="476" y="19.5" text-anchor="middle" fill="#34d399" font-size="11.5" font-weight="700" class="mono">0 DB QPS CACHE</text>
+  </g>
+
+  
+  <rect x="655" y="64" width="505" height="206" rx="12" fill="#090f1f" fill-opacity="0.82" stroke="#1e293b" stroke-width="1.2" />
+  <text x="674" y="84" fill="#475569" font-size="10" font-weight="700" letter-spacing="1.4" class="mono">LIVE SYSTEM TOPOLOGY</text>
+  <text x="1142" y="84" text-anchor="end" fill="#38bdf8" font-size="10" class="mono">us-east / ap-south</text>
+
+  
+  <path d="M 772 152 C 805 152, 812 120, 845 120" fill="none" stroke="#334155" stroke-width="1.8" />
+  <path d="M 772 168 C 805 168, 812 204, 845 204" fill="none" stroke="#334155" stroke-width="1.8" />
+  <path d="M 947 120 L 1018 120" fill="none" stroke="#334155" stroke-width="1.8" />
+  <path d="M 947 204 L 1018 204" fill="none" stroke="#334155" stroke-width="1.8" />
+  <path d="M 896 142 L 896 182" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="3 3" />
+  <path d="M 1076 142 L 1076 182" fill="none" stroke="#f43f5e" stroke-opacity="0.55" stroke-width="1.5" class="dashFlow" />
+  <text x="1084" y="165" fill="#fb7185" font-size="8.5" class="mono">5m TTL</text>
+
+  
+  <circle r="3.5" fill="#38bdf8" filter="url(#glow)">
+    <animateMotion dur="1.8s" repeatCount="indefinite" path="M 772 152 C 805 152, 812 120, 845 120" />
+  </circle>
+  <circle r="3.5" fill="#f59e0b" filter="url(#glow)">
+    <animateMotion dur="2.1s" repeatCount="indefinite" path="M 772 168 C 805 168, 812 204, 845 204" />
+  </circle>
+  <circle r="3.5" fill="#f43f5e" filter="url(#glow)">
+    <animateMotion dur="1.4s" repeatCount="indefinite" path="M 947 120 L 1018 120" />
+  </circle>
+  <circle r="3.5" fill="#10b981" filter="url(#glow)">
+    <animateMotion dur="1.9s" repeatCount="indefinite" path="M 947 204 L 1018 204" />
+  </circle>
+  <circle r="3" fill="#818cf8" filter="url(#glow)">
+    <animateMotion dur="2.4s" repeatCount="indefinite" path="M 896 142 L 896 182" />
+  </circle>
+
+  
+  
+  <rect x="678" y="138" width="94" height="44" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.3" />
+  <text x="725" y="157" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="700" class="mono">API GW</text>
+  <text x="725" y="172" text-anchor="middle" fill="#38bdf8" font-size="9" class="mono">33ms avg</text>
+
+  
+  <rect x="845" y="98" width="102" height="44" rx="8" fill="#0f172a" stroke="#818cf8" stroke-width="1.3" />
+  <text x="896" y="117" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="700" class="mono">EKS JOBS</text>
+  <text x="896" y="132" text-anchor="middle" fill="#a5b4fc" font-size="9" class="mono">5x parallel</text>
+
+  
+  <rect x="845" y="182" width="102" height="44" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-width="1.3" />
+  <text x="896" y="201" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="700" class="mono">KAFKA MSK</text>
+  <text x="896" y="216" text-anchor="middle" fill="#fcd34d" font-size="9" class="mono">idempotent</text>
+
+  
+  <rect x="1018" y="98" width="116" height="44" rx="8" fill="#0f172a" stroke="#f43f5e" stroke-width="1.3" />
+  <text x="1076" y="117" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="700" class="mono">REDISEARCH</text>
+  <text x="1076" y="132" text-anchor="middle" fill="#fda4af" font-size="9" class="mono">100K+ terms</text>
+
+  
+  <rect x="1018" y="182" width="116" height="44" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1.3" />
+  <text x="1076" y="201" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="700" class="mono">PRIMARY DB</text>
+  <text x="1076" y="216" text-anchor="middle" fill="#6ee7b7" font-size="9" class="mono">0 stale read</text>
+
+  
+  <line x1="674" y1="242" x2="1142" y2="242" stroke="#1e293b" stroke-width="1" />
+  <text x="908" y="258" text-anchor="middle" fill="#64748b" font-size="9.5" class="mono">EKS: 5/5 READY  •  KAFKA LAG: 0  •  REPLICA LAG: BYPASSED  •  HARNESS: ON</text>
+</svg>
