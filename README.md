@@ -1,428 +1,238 @@
 <div align="center">
 
-<!-- Dynamic Gradient Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,25&height=300&section=header&text=NIMISH%20SAKALKALE&fontSize=80&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20|%20AI/ML%20Researcher%20|%20VIT%20Vellore&descAlignY=55&descSize=20"/>
 
-</div>
+<img src="./header.svg" alt="Nimish Sakalkale - Distributed Systems Control Plane" width="100%"/>
 
-<!-- Animated Typing Banner -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=32&duration=2000&pause=1000&color=3B82F6&center=true&vCenter=true&multiline=true&repeat=true&width=1200&height=120&lines=Integrated+M.Tech+Computer+Science+Engineering;CGPA+9.10+%7C+Published+IEEE+Researcher;2x+Hackathon+Champion+%7C+Industrial+AI%2FML+Intern" alt="Typing SVG" />
-</p>
+<!-- Live Terminal Typing Prompt -->
+<a href="https://github.com/nsakalkale">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2400&pause=850&color=00F5D4&center=true&vCenter=true&repeat=true&width=920&height=52&lines=%24+whoami+%E2%86%92+Software+Engineer+(Backend+%7C+Distributed+Systems+%7C+Cloud%2FSRE);%24+uptime+%E2%86%92+25+straight+weeks+shipping+162%2B+PRs+across+12+services;%24+git+diff+--stat+%E2%86%92+2%2C515+lines+of+legacy+code+happily+deleted;%24+status+%E2%86%92+debugging+Kafka+lag%2C+chasing+sub-50ms+APIs+%26+shipping+with+Claude" alt="Live Terminal Prompt" />
+</a>
 
 <br/>
 
-<!-- Sleek Stats Bar -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Education-VIT_Vellore-2563EB?style=for-the-badge&logo=google-scholar&logoColor=white&labelColor=1e293b"/>
-  <img src="https://img.shields.io/badge/CGPA-9.10%2F10.0-10B981?style=for-the-badge&logo=academia&logoColor=white&labelColor=1e293b"/>
-  <img src="https://img.shields.io/badge/Research-IEEE_Published-8B5CF6?style=for-the-badge&logo=ieee&logoColor=white&labelColor=1e293b"/>
-  <img src="https://img.shields.io/badge/Status-Graduating_2027-F59E0B?style=for-the-badge&logo=calendar&logoColor=white&labelColor=1e293b"/>
-</p>
-
-<!-- Social Connect Bar -->
-<p align="center">
+<!-- Live Telemetry Status Pills -->
+<p>
+  <img src="https://img.shields.io/badge/CLUSTER-ONLINE-00F5D4?style=for-the-badge&logo=statuspage&logoColor=090d16&labelColor=0f172a"/>
+  <img src="https://img.shields.io/badge/ROLE-BACKEND_%26_SRE-6366F1?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=0f172a"/>
+  <img src="https://img.shields.io/badge/BASE-BENGALURU_IN-10B981?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0f172a"/>
+  <a href="https://www.linkedin.com/in/nimishsakalkale/">
+    <img src="https://img.shields.io/badge/LINKEDIN-PING_ME-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a"/>
+  </a>
   <a href="mailto:nimishsakalkale.work@gmail.com">
-    <img src="https://img.shields.io/badge/Email-nimishsakalkale.work-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e293b"/>
-  </a>
-  <a href="edin.com/in/nimishsakalkale/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1e293b"/>
-  </a>
-  <a href="https://www.github.com/nsakalkale">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1e293b"/>
-  </a>
-  <a href="tel:+917389008731">
-    <img src="https://img.shields.io/badge/Phone-+91_7389008731-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=1e293b"/>
+    <img src="https://img.shields.io/badge/EMAIL-SAY_HI-F43F5E?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a"/>
   </a>
 </p>
 
-<br/>
-
-<!-- Snake Contribution Animation -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
-</picture>
-
-<br/><br/>
-
----
-
-<!-- Animated Separator -->
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
-
-## PROFESSIONAL OVERVIEW
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Academic Excellence
-
-**Integrated M.Tech in Computer Science**  
-Vellore Institute of Technology, Vellore
-
-```yaml
-CGPA: 9.10 / 10.0
-Semester: 7th (Ongoing)
-Graduation: 2027
-Specialization: Core CSE
-```
-
-**Previous Education**
-```yaml
-12th Grade: 92.2% (O.P. Jindal School)
-10th Grade: 93.8% (O.P. Jindal School)
-Year: 2022
-```
-
-</td>
-<td width="50%" valign="top">
-
-### Industry Experience
-
-**Full Stack & AI/ML Industrial Intern**  
-Jindal Steel and Power Limited
-
-```yaml
-Duration: Jun 2024 - Jul 2024
-Location: Raigarh, Chhattisgarh
-```
-
-**Key Contributions**
-- Computer Vision PPE Detection System
-- OCR Document Verification Workflows
-- Real-time React Operational Dashboards
-- Production ML Model Integration
-
-</td>
-</tr>
-</table>
-
----
-
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
-
-## TECHNOLOGY STACK
-
-<div align="center">
-
-### Core Programming
-
-<table>
-<tr>
-  <td align="center" width="120">
-    <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="60" height="60" />
-    <br/><sub><b>C++</b></sub>
-  </td>
-  <td align="center" width="120">
-    <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="60" height="60" />
-    <br/><sub><b>Python</b></sub>
-  </td>
-  <td align="center" width="120">
-    <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="60" height="60" />
-    <br/><sub><b>Java</b></sub>
-  </td>
-  <td align="center" width="120">
-    <img src="https://skillicons.dev/icons?i=c" width="60" height="60" alt="C" />
-    <br/><sub><b>C</b></sub>
-  </td>
-  <td align="center" width="120">
-    <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="SQL" width="60" height="60" />
-    <br/><sub><b>SQL</b></sub>
-  </td>
-</tr>
-</table>
-
-### Web Technologies
-
-<table>
-<tr>
-  <td align="center" width="120">
-    <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="60" height="60" />
-    <br/><sub><b>React.js</b></sub>
-  </td>
-  <td align="center" width="120">
-    <img src="https://skillicons.dev/icons?i=nodejs" width="60" height="60" alt="Node.js" />
-    <br/><sub><b>Node.js</b></sub>
-  </td>
-  <td align="center" width="120">
-    <img src="https://skillicons.dev/icons?i=html" width="60" height="60" alt="HTML5" />
-    <br/><sub><b>HTML5</b></sub>
-  </td>
-  <td align="center" width="120">
-    <img src="https://skillicons.dev/icons?i=css" width="60" height="60" alt="CSS3" />
-    <br/><sub><b>CSS3</b></sub>
-  </td>
-</tr>
-</table>
-
-### Data & Tools
-
-<table>
-<tr>
-  <td align="center" width="120">
-    <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="60" height="60" />
-    <br/><sub><b>MySQL</b></sub>
-  </td>
-  <td align="center" width="120">
-    <img src="https://skillicons.dev/icons?i=mongodb" width="60" height="60" alt="MongoDB" />
-    <br/><sub><b>MongoDB</b></sub>
-  </td>
-  <td align="center" width="120">
-    <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="60" height="60" />
-    <br/><sub><b>GitHub</b></sub>
-  </td>
-  <td align="center" width="120">
-    <img src="https://skillicons.dev/icons?i=git" width="60" height="60" alt="Git" />
-    <br/><sub><b>Git</b></sub>
-  </td>
-  <td align="center" width="120">
-    <img src="https://skillicons.dev/icons?i=postman" width="60" height="60" alt="Postman" />
-    <br/><sub><b>Postman</b></sub>
-  </td>
-  <td align="center" width="120">
-    <img src="https://skillicons.dev/icons?i=linux" width="60" height="60" alt="Linux" />
-    <br/><sub><b>Linux</b></sub>
-  </td>
-</tr>
-</table>
-
 </div>
 
 ---
 
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
-
-## GITHUB ANALYTICS
-
-<div align="center">
+## `$ kubectl describe engineer/nimish`
 
 <table>
 <tr>
-<td width="50%">
-<img src="https://github-readme-stats.vercel.app/api?username=nsakalkale&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=8B5CF6&text_color=E5E7EB&ring_color=3B82F6&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+<td width="52%" valign="top">
+
+```text
+   _   _ _           _     _       ___  ____
+  | \ | (_)_ __ ___ (_)___| |__   / _ \/ ___|
+  |  \| | | '_ ` _ \| / __| '_ \ | | | \___ \
+  | |\  | | | | | | | \__ \ | | || |_| |___) |
+  |_| \_|_|_| |_| |_|_|___/_| |_| \___/|____/
+
+  nimish@bengaluru-cluster
+  ────────────────────────────────────────────
+  Role       : Backend / Systems / Cloud-SRE
+  Currently  : Backend Eng Intern @ Simpplr
+  Education  : M.Tech CSE @ VIT Vellore (9.13)
+  Graduating : 2027 (Bengaluru-bound)
+  Uptime     : 162+ merged PRs | 12 services
+  Armor      : ~1,100 automated tests (89.7%)
+  Copilot    : Claude + structured prompts
+  Hobby      : Turning 21 DB calls into 1
+```
+
 </td>
-<td width="50%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nsakalkale&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&text_color=E5E7EB" alt="Top Languages"/>
+<td width="48%" valign="top">
+
+```dockerfile
+# How I actually operate in production
+FROM coffee:latest AS builder
+
+LABEL maintainer="Nimish Sakalkale"
+LABEL philosophy="Deleting bad code > writing clever code"
+
+ENV STACK="TypeScript, Node.js, Python, C++, Go-ing fast"
+ENV INFRA="AWS (EKS, MSK, RDS, ECR), Redis, Kafka, ArgoCD"
+ENV OBSERVABILITY="Kafka UI, Groundcover, Coralogix, Langfuse"
+
+# My idea of a good Friday night:
+RUN hunt --root-cause --no-bandaids \
+ && kill --n-plus-one-queries --reduction="95%" \
+ && write-tests --count=1100 --block-low-coverage \
+ && triage --slack-channels="all" --fix-before-demo
+
+# Always leave the cluster healthier than you found it
+HEALTHCHECK --interval=10s CMD check-readiness-not-just-liveness || retry
+ENTRYPOINT ["ship", "--reliable", "--zero-drama"]
+```
+
 </td>
 </tr>
 </table>
+
+---
+
+## `$ tail -f /var/log/production-war-stories.log`
+
+> *Click any incident or architecture log below to inspect the trace.*
+
+<details open>
+<summary><b>🔥 [INCIDENT-01] The 63-Minute Replica-Lag Rescue @ Simpplr</b> — <code>PostgreSQL</code> <code>Primary-DB</code> <code>Zero-Data-Loss</code></summary>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nsakalkale&theme=tokyonight&hide_border=true&background=0D1117&stroke=3B82F6&ring=8B5CF6&fire=F59E0B&currStreakLabel=E5E7EB&sideLabels=3B82F6&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=94A3B8" alt="GitHub Streak"/>
+```log
+[ALERT]  Sandbox refresh wiped old env, then stalled before provisioning the new one.
+[TRACE]  Progress tracker was reading from a lagging read-replica -> saw stale state -> aborted.
+[FIX]    Re-routed critical progress reads straight to the primary write DB (2 unsafe reads -> 0).
+[RESULT] Resolved end-to-end in 63 minutes. Zero customers stranded without a sandbox.
+```
 
-<br/><br/>
+</details>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nsakalkale&bg_color=0d1117&color=3b82f6&line=8b5cf6&point=f59e0b&area=true&hide_border=true&custom_title=Contribution%20Activity%20Graph" alt="Activity Graph"/>
+<details>
+<summary><b>⚡ [PERF-02] Teaching Redis to Serve 100K+ Terms Without Waking Postgres</b> — <code>RediSearch</code> <code>RedisJSON</code> <code>Throttling</code></summary>
 
-<br/><br/>
+<br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=nsakalkale&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7&title=Commits,Repositories,Stars,Followers,PullRequest,Issues" alt="GitHub Trophies"/>
+```log
+[PROBLEM] AI assistant needed instant, permission-scoped acronym search during live chat.
+[DESIGN]  Built 5 APIs backed by RediSearch over RedisJSON + distributed rebuild locks.
+[GUARD]   Added throttled DB fallback + 5-min TTL so a cold cache never thundering-herds Postgres.
+[RESULT]  3 cache calls, 0 DB queries per search. Built to scale past 100,000+ terms.
+```
 
-</div>
+</details>
+
+<details>
+<summary><b>🚀 [SCALE-03] Replacing 5 Slow Loops with Parallel AWS EKS Worker Jobs</b> — <code>Kubernetes</code> <code>Multi-Service</code> <code>-709 LOC</code></summary>
+
+<br/>
+
+```log
+[PROBLEM] Multi-service sandbox cloning was slow, brittle, and hammered an external provider in 5 loops.
+[DESIGN]  Took end-to-end ownership across services -> parallelized EKS worker jobs
+          (5 concurrent reads, 500-row transactional batches, 16 schema-conflict tables handled).
+[BONUS]   Also trimmed Navigation API latency by 150-200ms (-1,296 LOC) & N+1 calls 21 -> 1 (-95%).
+[RESULT]  5 external loops -> 0 (-100%), 709 lines deleted, rock-solid multi-service clones.
+```
+
+</details>
+
+<details>
+<summary><b>🛰️ [SRE-04] Kafka Lag Forensics, Idempotency & Midnight Demo Saves</b> — <code>AWS MSK</code> <code>Kafka UI</code> <code>EKS Probes</code> <code>Slack</code></summary>
+
+<br/>
+
+```log
+[DEBUG]   Traced 4 silent Kafka consumer stalls (103 queued events) via Kafka UI lag/payload inspection
+          + Groundcover, Coralogix & Langfuse traces -> restarted stalled EKS pods & tuned probe retries.
+[SAFETY]  Enforced idempotency keys on sequential multi-tenant queues + atomic 2-way role rollback.
+[ROLLOUT] Shipped language-enablement APIs (6 -> 31 languages, +417%) gated behind Harness feature flags.
+[OWNERS]  Proactively jumped into Slack threads overnight to rescue live sales demos (2 fixed in <90m)
+          and unblocked ~600 test environments from a single poison record.
+```
+
+</details>
+
+<details>
+<summary><b>👁️ [STREAM-05] Real-Time Industrial Vision Over WebSockets @ Jindal Steel & Power</b> — <code>Python</code> <code>YOLOv8</code> <code>WebSockets</code> <code>React</code></summary>
+
+<br/>
+
+```log
+[SYSTEM]  Decoupled YOLOv8 PPE inference from ingestion over WebSockets for low-latency live streams.
+[BACKEND] Built RESTful APIs + React dashboard with strict payload validation & structured DB logging.
+[RESULT]  Real-time plant safety alerts, live visual tracking, and auditable compliance history.
+```
+
+</details>
 
 ---
 
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
-
-## ACHIEVEMENTS & RECOGNITION
+## `$ ls -la ~/arsenal/`
 
 <div align="center">
 
-<table>
-<tr>
-<td width="33%" align="center">
+#### Core Languages, Frameworks & Data Engines
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,java,c,nodejs,express,nestjs,react" alt="Languages and Frameworks"/>
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka,docker,kubernetes,githubactions,jenkins,git,linux,postman,pytorch" alt="Data and DevOps"/>
+</p>
 
-### Hackathon Champion
-
-**Code4Change 2024**  
-Yantra - VIT Vellore
-
-<img src="https://img.shields.io/badge/Status-Winner-FFD700?style=for-the-badge&logo=trophy&logoColor=white&labelColor=1e293b"/>
-
-</td>
-<td width="33%" align="center">
-
-### Hackathon Champion
-
-**AgriHack 2025**  
-VIT Vellore
-
-<img src="https://img.shields.io/badge/Status-Winner-FFD700?style=for-the-badge&logo=trophy&logoColor=white&labelColor=1e293b"/>
-
-</td>
-<td width="33%" align="center">
-
-### Published Researcher
-
-**MPAGS - IEEE Conference**  
-ICOIICS, Nepal
-
-<img src="https://img.shields.io/badge/Status-Published-10B981?style=for-the-badge&logo=ieee&logoColor=white&labelColor=1e293b"/>
-
-</td>
-</tr>
-</table>
+#### Cloud Control Plane, Observability & AI Workflow
+<p>
+  <img src="https://img.shields.io/badge/AWS-EKS_%7C_MSK_%7C_EC2_%7C_RDS_%7C_ECR_%7C_Route53_%7C_CloudFront_%7C_S3_%7C_Lambda-FF9900?style=for-the-badge&labelColor=0f172a"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/RediSearch_%26_RedisJSON-DC382D?style=for-the-badge&logo=redis&logoColor=white&labelColor=0f172a"/>
+  <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white&labelColor=0f172a"/>
+  <img src="https://img.shields.io/badge/Harness_Flags-00ADE4?style=for-the-badge&logo=harness&logoColor=white&labelColor=0f172a"/>
+  <img src="https://img.shields.io/badge/SpiceDB-6366F1?style=for-the-badge&logo=auth0&logoColor=white&labelColor=0f172a"/>
+  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white&labelColor=0f172a"/>
+  <img src="https://img.shields.io/badge/Kafka_UI-38BDF8?style=for-the-badge&logo=apachekafka&logoColor=white&labelColor=0f172a"/>
+  <img src="https://img.shields.io/badge/Groundcover_%E2%80%A2_Coralogix_%E2%80%A2_Langfuse-10B981?style=for-the-badge&labelColor=0f172a"/>
+  <img src="https://img.shields.io/badge/Claude_Prompt_Eng-D97757?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=0f172a"/>
+</p>
 
 </div>
 
 ---
 
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
-
-## RESEARCH PUBLICATION
-
-<div align="center">
-
-### Multi-Phase Adaptive Grid Search (MPAGS)
-
-**Conference:** ICOIICS, Nepal | **Status:** Published (Pending IEEE Xplore Indexing)
-
-</div>
-
-<table>
-<tr>
-<td width="50%">
-
-**Authors**
-```
-1. Nimish Sakalkale (First Author)
-2. Vaibhavi Pandey
-3. Dr. S. Ranjithkumar
-```
-
-**Research Domain**
-```
-Machine Learning
-Hyperparameter Optimization
-Algorithm Design
-```
-
-</td>
-<td width="50%">
-
-**Key Innovation**
-
-Phased, time-budgeted hyperparameter optimization framework using adaptive grid refinement and multi-fidelity evaluation.
-
-**Impact Metrics**
-```yaml
-Performance: 94% reduction in search time
-Comparison: Outperforms Grid Search & Random Search
-Applications: AutoML, Model Tuning
-```
-
-</td>
-</tr>
-</table>
-
----
-
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
-
-## PROJECT PORTFOLIO
+## `$ git log --grep="side-quests" --oneline`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Command-Line AI Agent
+### 🤖 `cli-ai-agent` — *Talk to Your Terminal*
+*Natural language in, validated shell execution out.*
 
-**Automated Task Execution System**
-
-```typescript
-const project = {
-  type: "CLI Automation Tool",
-  stack: ["Python", "NLP", "CLI"],
-  features: [
-    "Natural language to system commands",
-    "Safety validation checks",
-    "Interactive feedback system",
-    "Workflow automation"
-  ],
-  impact: "Reduced manual effort by automating repetitive tasks"
-};
+```bash
+$ agent "find all pods in CrashLoopBackOff and tail logs"
+✔ parsed intent -> validated safety rules -> running concurrently
 ```
 
-<img src="https://img.shields.io/badge/Status-Active-10B981?style=flat-square&logo=checkmarx&logoColor=white"/>
-<img src="https://img.shields.io/badge/Type-CLI_Tool-3B82F6?style=flat-square&logo=terminal&logoColor=white"/>
+* Cross-platform **Python + Linux Shell + LLM** automation engine
+* Strict pre-execution safety validation (so it never runs `rm -rf /`)
+* Concurrent execution pipeline for fast multi-step ops
 
 </td>
 <td width="50%" valign="top">
 
-### DeepClean: Dataset Intelligence
+### 🧹 `deepclean` — *Autopilot Data Hygiene*
+*Because messy data ruins good pipelines.*
 
-**Adaptive Preprocessing Engine**
-
-```typescript
-const project = {
-  type: "ML Pipeline",
-  stack: ["Python", "Scikit-learn", "AutoML"],
-  features: [
-    "Semantic-aware preprocessing",
-    "AutoML benchmarking",
-    "Data leakage prevention",
-    "Before/after metrics (Accuracy, R²)"
-  ],
-  impact: "Significantly reduced data quality issues"
-};
+```bash
+$ deepclean run --dataset raw.csv --benchmark all
+✔ imputed nulls | encoded features | zero leakage | ranked models
 ```
 
-<img src="https://img.shields.io/badge/Status-Active-10B981?style=flat-square&logo=checkmarx&logoColor=white"/>
-<img src="https://img.shields.io/badge/Type-ML_Pipeline-8B5CF6?style=flat-square&logo=python&logoColor=white"/>
+* Automated preprocessing & **AutoML** benchmarking in **Python, Scikit-learn & PyTorch**
+* Handles missing values, outliers, encoding, normalization & comparative model scoring
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-### JunkIn Food Ordering Platform
-
-**Full-Stack Web Application**
-
-```typescript
-const project = {
-  type: "Web Application",
-  stack: ["React.js", "Node.js", "MongoDB"],
-  features: [
-    "Table-side digital ordering",
-    "Real-time order tracking",
-    "Restaurant management",
-    "Payment integration"
-  ],
-  impact: "Reduced order turnaround time"
-};
-```
-
-<img src="https://img.shields.io/badge/Status-Deployed-10B981?style=flat-square&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Type-Full_Stack-F59E0B?style=flat-square&logo=react&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top">
-
-### MPAGS Research Implementation
-
-**Hyperparameter Optimization Framework**
-
-```typescript
-const project = {
-  type: "Research Project",
-  stack: ["Python", "NumPy", "ML Algorithms"],
-  features: [
-    "Adaptive grid refinement",
-    "Multi-fidelity evaluation",
-    "Time-budgeted optimization",
-    "Benchmark comparisons"
-  ],
-  achievement: "94% faster than traditional methods"
-};
-```
-
-<img src="https://img.shields.io/badge/Status-Published-10B981?style=flat-square&logo=ieee&logoColor=white"/>
-<img src="https://img.shields.io/badge/Type-Research-2563EB?style=flat-square&logo=academia&logoColor=white"/>
+### 🏆 Achievements & Speed-Run Side Quests
+* 🥇 **Winner — AgriHack (2025)** @ VIT Vellore
+* 🥇 **Winner — Yantra Code4Change Hackathon (2024)** @ VIT Vellore
+* ⚡ **Optimization Side Quest — [IEEE Xplore (ICOIICS 2025)](https://ieeexplore.ieee.org/document/11390225):** Built *MPAGS* (adaptive multi-fidelity grid refinement) to cut hyperparameter search compute by **>90%** — liked the speedup so much we published it as first author.
 
 </td>
 </tr>
@@ -430,171 +240,51 @@ const project = {
 
 ---
 
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
-
-## SKILL MATRIX
+## `$ htop --user=nsakalkale`
 
 <div align="center">
 
 <table>
 <tr>
-<td width="25%">
-
-**Programming Languages**
-- C
-- C++
-- Python
-- Java
-- SQL
-
+<td width="50%" align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nsakalkale&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090d16&title_color=00F5D4&icon_color=6366F1&text_color=E2E8F0&ring_color=00F5D4&include_all_commits=true&count_private=true" alt="GitHub Stats" width="100%"/>
 </td>
-<td width="25%">
-
-**Web Development**
-- React.js
-- Node.js
-- REST APIs
-- HTML
-- CSS
-
-</td>
-<td width="25%">
-
-**Databases**
-- MySQL
-- MongoDB
-- Database Design
-- Query Optimization
-
-</td>
-<td width="25%">
-
-**Tools & Platforms**
-- Git & GitHub
-- Linux CLI
-- Postman
-- VS Code
-
-</td>
-</tr>
-<tr>
-<td colspan="2" width="50%">
-
-**Core Computer Science**
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Operating Systems
-- Database Management Systems
-
-</td>
-<td colspan="2" width="50%">
-
-**Machine Learning & AI**
-- Data Preprocessing
-- Feature Engineering
-- Model Evaluation
-- Neural Networks
-- Computer Vision
-- OCR Systems
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
-
-## CONTRIBUTION TIMELINE
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nsakalkale&theme=tokyonight" alt="Contribution Timeline"/>
-
-<br/><br/>
-
-<table>
-<tr>
-<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nsakalkale&theme=tokyonight" alt="Repos Per Language"/></td>
-<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nsakalkale&theme=tokyonight" alt="Most Commit Language"/></td>
-</tr>
-<tr>
-<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nsakalkale&theme=tokyonight" alt="Stats"/></td>
-<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nsakalkale&theme=tokyonight" alt="Productive Time"/></td>
-</tr>
-</table>
-
-</div>
-
----
-
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
-
-## CONNECT
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-**Email**  
-nimishsakalkale.work@gmail.com
-
-<a href="mailto:nimishsakalkale.work@gmail.com">
-<img src="https://img.shields.io/badge/Send_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e293b"/>
-</a>
-
-</td>
-<td align="center" width="33%">
-
-**LinkedIn**  
-Professional Network
-
-<a href="edin.com/in/nimishsakalkale/">
-<img src="https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1e293b"/>
-</a>
-
-</td>
-<td align="center" width="33%">
-
-**Phone**  
-+91 7389008731
-
-<a href="tel:+917389008731">
-<img src="https://img.shields.io/badge/Call-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=1e293b"/>
-</a>
-
+<td width="50%" align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nsakalkale&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=090d16&title_color=00F5D4&text_color=E2E8F0" alt="Top Languages" width="100%"/>
 </td>
 </tr>
 </table>
 
 <br/>
 
-**Location:** Raigarh, Chhattisgarh, India  
-**Current Status:** M.Tech Student (Expected Graduation: 2027)  
-**Availability:** Open to opportunities
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=nsakalkale&theme=tokyonight&hide_border=true&background=090d16&stroke=1e293b&ring=00F5D4&fire=F59E0B&currStreakLabel=00F5D4&sideLabels=94A3B8&currStreakNum=E2E8F0&sideNums=E2E8F0&dates=94A3B8" alt="GitHub Streak"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=nsakalkale&label=Profile+Views&color=3B82F6&style=for-the-badge"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nsakalkale&bg_color=090d16&color=00f5d4&line=6366f1&point=f59e0b&area=true&hide_border=true&custom_title=Commit%20Pulse" alt="Contribution Pulse" width="96%"/>
 
 </div>
 
 ---
 
+## `$ ping -c 1 nimish.dev`
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,25&height=120&section=footer"/>
+```bash
+64 bytes from nimish.dev: icmp_seq=1 ttl=64 time=0.42ms — status="ALWAYS UP FOR COOL SYSTEMS, HARD BUGS & 2027 SWE ROLES IN BENGALURU"
+```
 
-<br/>
+<p>
+  <a href="https://www.linkedin.com/in/nimishsakalkale/">
+    <img src="https://img.shields.io/badge/LinkedIn-nimishsakalkale-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a"/>
+  </a>
+  <a href="mailto:nimishsakalkale.work@gmail.com">
+    <img src="https://img.shields.io/badge/Email-nimishsakalkale.work@gmail.com-F43F5E?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=nsakalkale&label=PINGS&color=00F5D4&style=for-the-badge&labelColor=0f172a"/>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile;Open+to+collaboration+and+opportunities;Let's+build+something+amazing+together" alt="Footer"/>
-
-<br/><br/>
-
-**Last Updated:** 2025
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,35:1e1b4b,70:1d4ed8,100:06b6d4&height=115&section=footer" width="100%"/>
 
 </div>
