@@ -14,7 +14,7 @@
 <p>
   <img src="https://img.shields.io/badge/CLUSTER-ONLINE-00F5D4?style=for-the-badge&logo=statuspage&logoColor=090d16&labelColor=0f172a"/>
   <img src="https://img.shields.io/badge/ROLE-BACKEND_%26_SRE-6366F1?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=0f172a"/>
-  <img src="https://img.shields.io/badge/BASE-BENGALURU_IN-10B981?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0f172a"/>
+  <!-- <img src="https://img.shields.io/badge/BASE-BENGALURU_IN-10B981?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0f172a"/> -->
   <a href="https://www.linkedin.com/in/nimishsakalkale/">
     <img src="https://img.shields.io/badge/LINKEDIN-PING_ME-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a"/>
   </a>
@@ -40,12 +40,12 @@
   | |\  | | | | | | | \__ \ | | || |_| |___) |
   |_| \_|_|_| |_| |_|_|___/_| |_| \___/|____/
 
-  nimish@bengaluru-cluster
+  nimish@main-cluster
   ────────────────────────────────────────────
   Role       : Backend / Systems / Cloud-SRE
   Currently  : Backend Eng Intern @ Simpplr
   Education  : M.Tech CSE @ VIT Vellore (9.13)
-  Graduating : 2027 (Bengaluru-bound)
+  Graduating : 2027 
   Uptime     : 162+ merged PRs | 12 services
   Armor      : ~1,100 automated tests (89.7%)
   Copilot    : Claude + structured prompts
